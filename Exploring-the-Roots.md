@@ -1,3 +1,12 @@
+## Apple Documentation
+
+## man
+
+https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/
+http://www.mactech.com/articles/mactech/Vol.24/24.09/WritingHelpforman/index.html
+
+[OpenDarwin HOWTOs](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)
+
 ## Property lists
 
 ### plutil
