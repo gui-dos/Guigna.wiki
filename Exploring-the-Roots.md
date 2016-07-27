@@ -33,7 +33,7 @@
   [[Apple Copland Reference Documentation](http://www.pagetable.com/?p=211)]
 - Rhapsody, Yellow Box / Blue Box / Red Box
 - Carbon [[Inside Macintosh Volumes](http://hampa.ch/pub/software/MacOS/Doc/Inside Macintosh/)]
-- OpenDarwin, DarwinPorts [[OpenDarwin HOWTOs mirror](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)]
+- OpenDarwin [[OpenDarwin HOWTOs mirror](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)]
 
 ## Property lists
 
@@ -55,3 +55,8 @@
 `/Library/Receipts/InstallHistory.plist`
 
 Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processName` (`OS X Installer`, `softwareupdated`, `[Ii]nstaller`, `storeagent`)
+
+## Extended Attributes - Spotlight
+
+`xattr -p com.apple.metadata:kMDItemDownloadedDate filename | xxd -r -p | plutil -convert xml1 - -o -
+`
