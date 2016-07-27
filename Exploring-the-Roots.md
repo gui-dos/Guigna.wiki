@@ -60,6 +60,10 @@ Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processNam
 
 ## Extended Attributes - Spotlight
 
+`ls -l@`
+
+`xattr -l`
+
 **com.apple.FinderInfo**
 
 **com.apple.quarantine**
