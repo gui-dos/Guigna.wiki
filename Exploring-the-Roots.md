@@ -4,7 +4,7 @@
 
 [Available macOS Source Code](http://opensource.apple.com)
 
-[Open Source Projects included in macOS](http://www.apple.com/### opensource/)
+[Open Source Projects included in macOS](http://www.apple.com/opensource/)
 
 ### man
 
