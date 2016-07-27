@@ -58,5 +58,13 @@ Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processNam
 
 ## Extended Attributes - Spotlight
 
+**com.apple.FinderInfo**
+
+**com.apple.quarantine**
+
+**com.apple.metadata:kMDItemWhereFroms**
+
+**com.apple.metadata:kMDItemDownloadedDate**
+
 `xattr -p com.apple.metadata:kMDItemDownloadedDate filename | xxd -r -p | plutil -convert xml1 - -o -
 `
