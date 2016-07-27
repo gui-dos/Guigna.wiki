@@ -4,13 +4,14 @@
 
 [macOS Source Code](http://opensource.apple.com)
 
-[Summoary of Open Source Projects included in macOS](http://www.apple.com/opensource/)
+[Open Source Projects included in macOS](http://www.apple.com/opensource/)
 
 ## man
 
 [Mac OS X Manual Pages online](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/)
 
-http://www.mactech.com/articles/mactech/Vol.24/24.09/WritingHelpforman/index.html
+[_Writing Help for man - Learn how to write, install and test man help files on Mac OS X_
+ [MacTech]](http://www.mactech.com/articles/mactech/Vol.24/24.09/WritingHelpforman/index.html)
 
 `man mdoc`
 
