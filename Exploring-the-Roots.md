@@ -50,6 +50,8 @@
 
 ### pkgutil
 
+**com.apple.pkg.Essentials**
+
 `/var/db/receipts`
 
 `/Library/Receipts/InstallHistory.plist`
