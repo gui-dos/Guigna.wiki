@@ -1,10 +1,10 @@
 ## Apple Documentation
 
-[Mac Technology Overview](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/OSX_Technology_Overview/)
+[Mac Technology Overview [ADC]](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/OSX_Technology_Overview/)
 
-[Available macOS Source Code](http://opensource.apple.com)
+[Apple Open Source](http://opensource.apple.com)
 
-[Open Source Projects included in macOS](http://www.apple.com/opensource/)
+[Summary of Open Source Projects used by Apple](http://www.apple.com/opensource/)
 
 ### man
 
