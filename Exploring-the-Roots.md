@@ -2,6 +2,8 @@
 
 ### plutil
 
+```plutil -p```
+
 ## Packages
 
 ### pkgutil
