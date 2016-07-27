@@ -2,11 +2,11 @@
 
 [Mac Technology Overview](https://developer.apple.com/library/mac/documentation/MacOSX/Conceptual/OSX_Technology_Overview/)
 
-[macOS Source Code](http://opensource.apple.com)
+[Available macOS Source Code](http://opensource.apple.com)
 
-[Open Source Projects included in macOS](http://www.apple.com/opensource/)
+[Open Source Projects included in macOS](http://www.apple.com/### opensource/)
 
-## man
+### man
 
 [Mac OS X Manual Pages online](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/)
 
