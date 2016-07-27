@@ -68,3 +68,5 @@ Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processNam
 
 `xattr -p com.apple.metadata:kMDItemDownloadedDate filename | xxd -r -p | plutil -convert xml1 - -o -
 `
+
+`mdimport -A` list all attributes
