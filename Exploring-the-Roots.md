@@ -11,7 +11,19 @@ http://www.mactech.com/articles/mactech/Vol.24/24.09/WritingHelpforman/index.htm
 
 `x-man-page://man`
 
-[OpenDarwin HOWTOs](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)
+## macOS History
+
+- Pascal, HyperCard, MacApp
+- A/UX
+- OPENSTEP For Mach, Display PostScript, NSDataLink
+- PowerPC, CHRP, Taligent, Kaleida, BeOS
+- MkLinux
+- Newton, Dylan
+- Copland, NuKernel, OpenDoc, QuickDraw GX, QuickDraw 3D
+  [[Apple Copland Reference Documentation](http://www.pagetable.com/?p=211)]
+- Rhapsody, Yellow Box / Blue Box / Red Box
+- Carbon [[Inside Macintosh Volumes](http://hampa.ch/pub/software/MacOS/Doc/Inside Macintosh/)]
+- OpenDarwin, DarwinPorts [[OpenDarwin HOWTOs mirror](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)]
 
 ## Property lists
 
