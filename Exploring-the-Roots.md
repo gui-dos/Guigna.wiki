@@ -4,7 +4,9 @@
 
 [Apple Open Source](http://opensource.apple.com)
 
-[Summary of Open Source Projects used by Apple](http://www.apple.com/opensource/)
+[Summary of Open Source projects used by Apple](http://www.apple.com/opensource/)
+
+`open ~/Library/Developer/Shared/Documentation/DocSets/com.apple.adc.documentation.OSX.docset/Contents/Resources/Documents/`
 
 ### man
 
