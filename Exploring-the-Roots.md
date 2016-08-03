@@ -76,3 +76,13 @@ Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processNam
 `
 
 `mdimport -A` list all attributes
+
+## Teminal - BASH
+
+[Shell Scripting Primer  [ADC]](https://developer.apple.com/library/mac/documentation/OpenSource/Conceptual/ShellScripting/)
+
+[Advanced Bash-Scripting Guide  [LDP]](http://www.tldp.org/LDP/abs/html/)
+
+`bind '"\e[A": history-search-backward'`
+
+`bind '"\e[B": history-search-forward’`
