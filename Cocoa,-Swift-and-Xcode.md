@@ -6,30 +6,42 @@
 
 ### The Standard Library
 
-**IteratorProtocol**  
-- associatedtype **Element**  
-- **next()** -> Self.Element?
+**IteratorProtocol** 
+associatedtype **Element**  
+**next()** -> Self.Element?
 
 **Sequence**  
-- associatedtype **Iterator**: IteratorProtocol  
-- **makeIterator()** -> Self.Iterator
+associatedtype **Iterator**: IteratorProtocol  
+**makeIterator()** -> Self.Iterator
 
 **Equatable**  
-- **==**
+**==**
 
 **Comparable**: Equatable  
-- **<**
+**<**
 
-**IndexableBase**
-- associatedtype **Index**: Comparable
-- var **endIndex**: Self.Index 
-- var **startIndex**: Self.Index  
-- **subscript**(_: Self.Index)  
-- **subscript**(_: Range<Self.Index>)  
-- **formIndex**(after:)  
-- **index**(after:)
+**IndexableBase**  
+associatedtype **Index**: Comparable  
+var **endIndex**: Self.Index  
+var **startIndex**: Self.Index  
+**subscript**(\_: Self.Index)  
+**subscript**(\_: Range<Self.Index>)  
+**formIndex**(after:)  
+**index**(after:)
  
-**Indexable**: IndexableBase
+**Indexable**: IndexableBase  
+associatedtype **IndexDistance**: SignedInteger = Int  
+**distance**(from:to:)  
+**formIndex**(\_:offsetBy:)  
+**formIndex**(\_:offsetBy:limitedBy:)  
+**index**(\_:offsetBy:)  
+**index**(\_:offsetBy:limitedBy:)
 
-**Collection**: Indexable, Sequence
-
+**Collection**: Indexable, Sequence  
+var **count**: Self.IndexDistance  
+var **first**: Self.Iterator.Element?  
+var **indices**: Self.Indices  
+var **isEmpty**: Bool. 
+**prefix**(through:)  
+**prefix**(upTo:)  
+**suffix**(from:)
