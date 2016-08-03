@@ -14,14 +14,22 @@
 - associatedtype **Iterator**: IteratorProtocol  
 - **makeIterator()** -> Self.Iterator
 
-**Equatable**
+**Equatable**  
+- **==**
 
-**Comparable**: Equatable
+**Comparable**: Equatable  
+- **<**
 
-**IndexableBase**: Comparable
-
+**IndexableBase**
+- associatedtype **Index**: Comparable
+- var **endIndex**: Self.Index 
+- var **startIndex**: Self.Index  
+- **subscript**(_: Self.Index)  
+- **subscript**(_: Range<Self.Index>)  
+- **formIndex**(after:)  
+- **index**(after:)
+ 
 **Indexable**: IndexableBase
 
 **Collection**: Indexable, Sequence
-
 
