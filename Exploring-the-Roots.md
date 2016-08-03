@@ -54,8 +54,7 @@
 
 `/var/db/receipts`
 
-`/Library/Receipts/InstallHistory.plist`
-
+`/Library/Receipts/InstallHistory.plist` 
 Keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processName` (`OS X Installer`, `softwareupdated`, `[Ii]nstaller`, `storeagent`)
 
 ## Extended Attributes - Spotlight
