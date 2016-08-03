@@ -38,6 +38,7 @@ associatedtype **IndexDistance**: SignedInteger = Int
 **index**(\_:offsetBy:limitedBy:)
 
 **Collection**: Indexable, Sequence  
+associatedtype **Indices**: IndexableBase, Sequence = DefaultIndices<Self>  
 var **count**: Self.IndexDistance  
 var **first**: Self.Iterator.Element?  
 var **indices**: Self.Indices  
