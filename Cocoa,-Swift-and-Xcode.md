@@ -42,7 +42,7 @@ associatedtype **Indices**: IndexableBase, Sequence = DefaultIndices<Self>
 var **count**: Self.IndexDistance  
 var **first**: Self.Iterator.Element?  
 var **indices**: Self.Indices  
-var **isEmpty**: Bool. 
+var **isEmpty**: Bool  
 **prefix**(through:)  
 **prefix**(upTo:)  
 **suffix**(from:)
