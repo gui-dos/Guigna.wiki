@@ -6,7 +6,7 @@
 
 ### The Standard Library
 
-**IteratorProtocol** 
+**IteratorProtocol**  
 associatedtype **Element**  
 **next()** -> Self.Element?
 
