@@ -14,6 +14,14 @@
 - associatedtype **Iterator**: IteratorProtocol  
 - **makeIterator()** -> Self.Iterator
 
+**Equatable**
+
+**Comparable**: Equatable
+
+**IndexableBase**: Comparable
+
+**Indexable**: IndexableBase
+
 **Collection**: Indexable, Sequence
 
 
