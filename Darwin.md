@@ -1,6 +1,6 @@
 # Darwin
 
-## MACH
+## Mach
 
 ### System Calls
 
