@@ -46,3 +46,11 @@ var **isEmpty**: Bool
 **prefix**(through:)  
 **prefix**(upTo:)  
 **suffix**(from:)
+
+### Command Line Tools
+
+#### xcrun
+
+#### xcode-select
+
+#### xcodebuild
