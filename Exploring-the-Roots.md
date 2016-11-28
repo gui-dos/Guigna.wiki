@@ -48,10 +48,6 @@
 
 ## Packages - Archives
 
-### pkgutil
-
-**com.apple.pkg.Essentials**
-
 `/var/db/receipts`
 
 `/Library/Receipts/InstallHistory.plist`  
@@ -62,6 +58,10 @@ keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processNam
 ### lsbom
 
 ### xar
+
+### pkgutil
+
+**com.apple.pkg.Essentials**
 
 
 ## Extended Attributes - Spotlight
