@@ -57,6 +57,13 @@
 `/Library/Receipts/InstallHistory.plist`  
 keys: `date`, `displayName`, `displayVersion`, `packageIdentifiers`, `processName` (`OS X Installer`, `softwareupdated`, `[Ii]nstaller`, `storeagent`)
 
+### pax
+
+### lsbom
+
+### xar
+
+
 ## Extended Attributes - Spotlight
 
 `ls -l@`
