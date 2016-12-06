@@ -1,27 +1,27 @@
-## Open Source Libraries
+# Open Source Libraries
 
-### GitHub
-
-
-### CocoaPods - Carthage
-
-#### Alamofire
+## GitHub
 
 
-### Homebrew • MacPorts • pkgsrc • Fink • Cydia
+## CocoaPods - Carthage
 
-#### apt-get • dpkg
-#### CMake
-
-
-### X11 • GNUstep • Gtk • Qt
-
-#### XQuartz
-#### D-Bus
-#### GObject
-#### Qt Quick
+### Alamofire
 
 
-### Java • .NET • C# • Mono • Xamarin
+## Homebrew • MacPorts • pkgsrc • Fink • Cydia
 
-#### NuGet
+### apt-get • dpkg
+### CMake
+
+
+## X11 • GNUstep • Gtk • Qt
+
+### XQuartz
+### D-Bus
+### GObject
+### Qt Quick
+
+
+## Java • .NET • C# • Mono • Xamarin
+
+### NuGet
