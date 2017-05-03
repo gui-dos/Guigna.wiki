@@ -6,7 +6,9 @@
 
 [Summary of Open Source projects used by Apple](http://www.apple.com/opensource/)
 
-`open ~/Library/Developer/Shared/Documentation/DocSets/com.apple.adc.documentation.OSX.docset/Contents/Resources/Documents/`
+`open ~/Library/Developer/Shared/Documentation/DocSets/com.apple.adc.documentation.docset/Contents/Resources/Documents/ `
+
+[Retired Documents Library](https://developer.apple.com/legacy/library/navigation/)
 
 ### man
 
@@ -32,8 +34,10 @@
 - Copland, NuKernel, OpenDoc, QuickDraw GX, QuickDraw 3D
   [[Apple Copland Reference Documentation](http://www.pagetable.com/?p=211)]
 - Rhapsody, Yellow Box / Blue Box / Red Box
-- Carbon [[Inside Macintosh Volumes](http://hampa.ch/pub/software/MacOS/Doc/Inside Macintosh/)]
-- OpenDarwin [[OpenDarwin HOWTOs mirror](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)]
+- Carbon
+  [[Inside Macintosh Volumes](http://hampa.ch/pub/software/MacOS/Doc/Inside%20Macintosh/)]
+- OpenDarwin, DarwinPorts
+  [[OpenDarwin HOWTOs mirror](http://docs.huihoo.com/darwin/opendarwin/articles/index.html)]
 
 ## Property lists
 
