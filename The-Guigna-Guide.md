@@ -1,4 +1,4 @@
-###Guides###
+### Guides ###
 
 [MacPorts Guide](http://guide.macports.org)
 
@@ -10,7 +10,7 @@
 
 
 
-###Comparison###
+### Comparison ###
 
 |MacPorts              |Homebrew             |Fink                        |pkgsrc                            |
 |----------------------|---------------------|----------------------------|----------------------------------|
